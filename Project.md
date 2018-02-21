@@ -10,7 +10,7 @@ BookMyTix is an online movie-shows and ticket management system which serves as 
 
 Presently, we are unaware of a common place to look for tickets for different movies and looking for show times at various websites is not convenient.
 
-### Proposed Solution:
+### Proposed Solution
 An online management system which provides the customer with all the movies and theatres which are currently being shown in the theatres with the prices at one place and also a feature to remind the customers with email.
 
 BookMyTix is an online movie-shows and ticket management system. Customers can create their profile with basic information e.g first name, last name, address, payment, contact, email etc. 
