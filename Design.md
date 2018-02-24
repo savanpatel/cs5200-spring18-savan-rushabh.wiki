@@ -9,4 +9,4 @@ Alternatively, you can download a pdf file of sequence diagram (and zoom it) fro
 
 
 ### Sequence Diagram
-![Sequence Diagram](https://github.com/savanpatel/cs5200-spring18-savan-rushabh/blob/master/SEQUENCE-DIAGRAM.png)
+![Sequence Diagram](https://github.com/savanpatel/cs5200-spring18-savan-rushabh/blob/master/SEQUENCE_DIAGRAM.png)
